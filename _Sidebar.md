@@ -1,7 +1,7 @@
 시작하기 전
 ======
 
-[아이템이 없음]
+- [홈](https://github.com/Plurdis/PlurCrawler/wiki)
 
 인증 방법
 =====
