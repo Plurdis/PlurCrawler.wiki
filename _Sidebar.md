@@ -2,6 +2,7 @@
 ======
 
 - [홈](https://github.com/Plurdis/PlurCrawler/wiki)
+- [구글 API키 생성하기](https://github.com/Plurdis/PlurCrawler/wiki/Google-API%ED%82%A4-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 
 인증 방법
 =====
